@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ali El Hamdania · Portfolio qualité, méthodes &amp; cybersécurité</title>
+<meta name="description" content="Ali El Hamdania, ingénieur qualité, méthodes et amélioration continue : SMQ ISO 9001, audits internes et fournisseurs, non-conformités 8D, Lean, MSP. Région toulousaine.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ali El Hamdania · Ingénieur Qualité, Méthodes &amp; Amélioration continue">
+<meta property="og:description" content="SMQ ISO 9001, audits, non-conformités, Lean, MSP. Missions détaillées, réalisations et projets. Région toulousaine.">
+<meta property="og:locale" content="fr_FR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f8fb; --surface:#ffffff; --alt:#edf2f8; --ink:#14202e; --muted:#4a5a6b; --line:#d9e1ea;
+  --accent:#1f4e79; --accent-soft:#e3ecf5; --green:#2e7d6b; --green-soft:#e2f1ec; --amber:#a2661a; --amber-soft:#fbefdc;
+  --hero1:#16385a; --hero2:#1f4e79; --on-hero:#ffffff; --radius:14px; --max:1100px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1620; --surface:#16212d; --alt:#1a2634; --ink:#e8eef5; --muted:#a3b2c2; --line:#2a3b4d;
+    --accent:#8fb8e3; --accent-soft:#1d3550; --green:#7cc9b3; --green-soft:#173a32; --amber:#e6b469; --amber-soft:#3a2d14;
+    --hero1:#0b1a2b; --hero2:#16385a;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1620; --surface:#16212d; --alt:#1a2634; --ink:#e8eef5; --muted:#a3b2c2; --line:#2a3b4d;
+  --accent:#8fb8e3; --accent-soft:#1d3550; --green:#7cc9b3; --green-soft:#173a32; --amber:#e6b469; --amber-soft:#3a2d14;
+  --hero1:#0b1a2b; --hero2:#16385a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:'Open Sans',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+a{color:var(--accent)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;white-space:nowrap;padding-top:8px;padding-bottom:8px}
+nav.top a{text-decoration:none;color:var(--muted);font-size:.88rem;font-weight:600;padding:6px 10px;border-radius:8px}
+nav.top a:hover{color:var(--accent);background:var(--accent-soft)}
+nav.top .brand{color:var(--ink);margin-right:auto;font-weight:800}
+.theme{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:.85rem}
+
+header.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:var(--on-hero);padding:84px 0 70px}
+.hero .eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:10px 0 8px;font-weight:800}
+.hero .role{font-size:clamp(1.15rem,2.8vw,1.55rem);font-weight:600;opacity:.95;margin-bottom:16px}
+.hero p.lead{max-width:64ch;opacity:.92;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;padding:5px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
+.btn.light{background:#fff;color:#16385a}
+.btn.outline{border-color:rgba(255,255,255,.6);color:#fff}
+.btn.primary{background:var(--accent);color:var(--surface)}
+
+section{padding:68px 0}
+section.alt{background:var(--alt)}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
+h2{font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.2;margin:4px 0 8px}
+.sub{color:var(--muted);max-width:70ch;margin-bottom:30px}
+h3{font-size:1.1rem}
+
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.kpi b{display:block;font-size:2rem;line-height:1.15;color:var(--accent)}
+.kpi span{color:var(--muted);font-size:.9rem}
+
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
+.about p{margin-bottom:12px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.panel li{margin:0 0 8px 18px}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.fbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:7px 15px;border-radius:999px;font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit}
+.fbtn[aria-pressed="true"]{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+.timeline{display:grid;gap:14px}
+.job{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--radius);padding:0}
+.job[hidden]{display:none}
+.job summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+.job summary::-webkit-details-marker{display:none}
+.job summary::after{content:"+";font-size:1.4rem;color:var(--accent);font-weight:700;margin-left:auto}
+.job[open] summary::after{content:"−"}
+.job .body{padding:0 22px 20px}
+.job .org{color:var(--muted);font-size:.93rem}
+.date{font-size:.85rem;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:999px;white-space:nowrap}
+.job ul{padding-left:20px}
+.job li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.tag{font-size:.74rem;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.tag.g{background:var(--green-soft);color:var(--green)}
+.tag.a{background:var(--amber-soft);color:var(--amber)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h3{margin-bottom:6px}
+.card .meta{color:var(--muted);font-size:.88rem;margin-bottom:10px}
+.card ul{padding-left:18px}
+.card li{margin-bottom:5px}
+.star dt{font-weight:800;color:var(--accent);margin-top:10px;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}
+.star dd{margin:0}
+.badge{display:inline-block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:3px 10px;border-radius:999px;background:var(--amber-soft);color:var(--amber);margin-bottom:10px}
+.badge.done{background:var(--green-soft);color:var(--green)}
+
+.tablewrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:.92rem;background:var(--surface)}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top}
+th{background:var(--accent-soft)}
+tr:last-child td{border-bottom:0}
+
+.skillcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.skillcols .card ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+.skillcols .card li{background:var(--alt);border:1px solid var(--line);padding:3px 11px;border-radius:999px;font-size:.88rem;margin:0}
+
+form.contact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;max-width:640px}
+.fg{margin-bottom:16px}
+label{display:block;font-weight:700;font-size:.92rem;margin-bottom:5px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+textarea{min-height:140px;resize:vertical}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+#formmsg{margin-top:12px;font-weight:600}
+footer{background:var(--surface);border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.9rem;text-align:center}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:760px){.about{grid-template-columns:1fr}section{padding:48px 0}header.hero{padding:56px 0 48px}}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="brand" href="#top">Ali El Hamdania</a>
+    <a href="#apropos">À propos</a>
+    <a href="#recherche">Recherche</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#projets">Projets en cours</a>
+    <a href="#competences">Compétences</a>
+    <a href="#formations">Formations</a>
+    <a href="#contact">Contact</a>
+    <button class="theme" id="themeBtn" type="button" aria-label="Changer de thème">Thème</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Portfolio</p>
+    <h1>Ali El Hamdania</h1>
+    <p class="role">Ingénieur Qualité, Méthodes &amp; Amélioration continue</p>
+    <p class="lead">Ingénieur mécanique de formation, je rends les processus plus fiables, plus sûrs et plus performants, au plus près du terrain. Cette page complète mon CV et mon profil LinkedIn : elle détaille mes missions, mes réussites et les projets sur lesquels je travaille en ce moment.</p>
+    <div class="chips">
+      <span class="chip">Système qualité ISO 9001</span>
+      <span class="chip">Lean &amp; amélioration continue</span>
+      <span class="chip">MSP / SPC</span>
+      <span class="chip">Audits</span>
+      <span class="chip">Cybersécurité</span>
+      <span class="chip">Région toulousaine</span>
+    </div>
+    <div class="btns">
+      <a class="btn light" href="#contact">Me contacter</a>
+      <a class="btn outline" href="#parcours">Voir mes missions</a>
+      <a class="btn outline" href="https://www.linkedin.com/in/ali-elhamdania" target="_blank" rel="noopener">Profil LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="chiffres" style="padding-bottom:20px">
+  <div class="wrap reveal">
+    <div class="kpis">
+      <div class="kpi"><b>−30 %</b><span>de temps d'arrêt sur le débitage, grâce à la MSP (Vallourec)</span></div>
+      <div class="kpi"><b>ISO 9001</b><span>SMQ mis en place chez Anti Retour System (certification obtenue) puis chez SKILLS CO</span></div>
+      <div class="kpi"><b>6 ans</b><span>de conseil Lean en indépendant : industrie, BTP, centres d'appels</span></div>
+      <div class="kpi"><b>RNCP 7</b><span>formation de 8 mois en cybersécurité, plus le certificat Google</span></div>
+      <div class="kpi"><b>G → A</b><span>rénovation globale de ma maison, menée seul en 4 ans et demi</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="apropos" aria-labelledby="ap-title">
+  <div class="wrap about reveal">
+    <div>
+      <p class="kicker">À propos</p>
+      <h2 id="ap-title">Un ingénieur de terrain, curieux et méthodique</h2>
+      <p>J'ai construit mon parcours au contact de la production, de la maintenance et des bureaux d'études. Mon métier : comprendre comment un processus fonctionne vraiment, mesurer, puis l'améliorer avec les équipes qui le font vivre.</p>
+      <p>Chez Vallourec, j'ai découvert la maîtrise statistique des procédés et appris à faire travailler ensemble la maintenance, la forge, le bureau d'études, les méthodes et la production. Depuis, j'ai mis en place des systèmes qualité jusqu'à la certification, conseillé des entreprises très différentes en Lean, et audité des sites de terrain.</p>
+      <p>La sécurité est le fil rouge : sécurité des personnes et des interventions, puis sécurité des systèmes d'information avec ma formation en cybersécurité. Aujourd'hui, je travaille aussi avec l'IA pour structurer et automatiser mon travail.</p>
+      <p>En dehors du travail, je suis arbitre officiel et éducateur de football : garder son calme, désamorcer les tensions, rester ferme quand il le faut.</p>
+    </div>
+    <aside class="panel" aria-label="Repères">
+      <h3 style="margin-bottom:10px">Repères</h3>
+      <ul>
+        <li>Ingénieur mécanique, ENIT Tarbes</li>
+        <li>Qualité, méthodes, maintenance, amélioration continue</li>
+        <li>Formé en cybersécurité (titre RNCP niveau 7)</li>
+        <li>Langues : arabe littéraire (maternelle), français, anglais professionnel</li>
+        <li>Recherche : CDI, CDD ou mission en région toulousaine</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="recherche" aria-labelledby="rc-title">
+  <div class="wrap reveal">
+    <p class="kicker">Ce que je recherche</p>
+    <h2 id="rc-title">Un poste où la qualité se vit sur le terrain</h2>
+    <div class="skillcols">
+      <article class="card"><h3>Postes visés</h3><ul>
+        <li>Responsable Qualité</li><li>Ingénieur Qualité</li><li>Ingénieur Méthodes</li><li>Chargé des méthodes</li><li>Auditeur qualité</li><li>Amélioration continue</li></ul></article>
+      <article class="card"><h3>Ce que j'apporte</h3><ul>
+        <li>SMQ ISO 9001</li><li>Audits internes et fournisseurs</li><li>Non-conformités, 8D, CAPA</li><li>Plans d'actions et KPI</li><li>Gammes et modes opératoires</li><li>MSP / SPC</li><li>Lean</li></ul></article>
+      <article class="card"><h3>Où et comment</h3><ul>
+        <li>Région toulousaine</li><li>CDI, CDD ou mission</li><li>Industrie, aéronautique, services</li><li>Cybersécurité en atout</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="parcours" aria-labelledby="pa-title">
+  <div class="wrap">
+    <p class="kicker">Parcours</p>
+    <h2 id="pa-title">Mes missions, en détail</h2>
+    <p class="sub">Cliquez sur une mission pour la déplier. Filtrez par métier pour ne voir que ce qui vous intéresse.</p>
+    <div class="filters" role="group" aria-label="Filtrer par métier">
+      <button class="fbtn" data-f="all" aria-pressed="true" type="button">Toutes</button>
+      <button class="fbtn" data-f="qualite" aria-pressed="false" type="button">Qualité &amp; audit</button>
+      <button class="fbtn" data-f="methodes" aria-pressed="false" type="button">Méthodes &amp; Lean</button>
+      <button class="fbtn" data-f="maintenance" aria-pressed="false" type="button">Maintenance &amp; sécurité</button>
+    </div>
+    <div class="timeline" id="jobs">
+
+      <details class="job" data-cat="qualite" open>
+        <summary><div><h3>Responsable Qualité</h3><p class="org">SKILLS CO · Toulouse</p></div><span class="date">09/2024 – 02/2026</span></summary>
+        <div class="body">
+          <div class="tags"><span class="tag">Qualité &amp; audit</span></div>
+          <ul>
+            <li>Mise en place complète du système de management de la qualité en vue de la certification ISO 9001</li>
+            <li>Cartographie des processus et maîtrise documentaire</li>
+            <li>Définition et suivi des indicateurs qualité (KPI)</li>
+            <li>Animation des revues de conformité</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="job" data-cat="methodes qualite">
+        <summary><div><h3>Consultant Lean Manufacturing, Méthodes &amp; Audits Qualité</h3><p class="org">Indépendant · Toulouse</p></div><span class="date">09/2016 – 09/2022</span></summary>
+        <div class="body">
+          <div class="tags"><span class="tag g">Méthodes &amp; Lean</span><span class="tag">Qualité &amp; audit</span></div>
+          <ul>
+            <li>Accompagnement d'entreprises très variées : centres d'appels, PME industrielles, fabrication, BTP et construction</li>
+            <li>Cartographie des flux (VSM), 5S, standardisation des postes</li>
+            <li>Résolution de problèmes en démarche DMAIC et PDCA</li>
+            <li>Audits de sous-traitants et plans d'actions correctives (CAPA)</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="job" data-cat="maintenance qualite">
+        <summary><div><h3>Ingénieur Audit &amp; Maintenance préventive</h3><p class="org">Spacer, pour le compte de Dalkia · Auto-entrepreneur · Hautes-Pyrénées</p></div><span class="date">09/2012 – 09/2014</span></summary>
+        <div class="body">
+          <div class="tags"><span class="tag">Audit terrain</span><span class="tag a">Sécurité</span></div>
+          <ul>
+            <li>Audits des sites d'antennes 4G du réseau mobile (Tarbes et zones de montagne), selon une grille d'audit définie par le donneur d'ordre</li>
+            <li>Contrôle du fonctionnement, du respect des règles de sécurité, des accès et de l'état des locaux techniques</li>
+            <li>Rédaction des rapports d'audit pour l'ensemble des sites de la région</li>
+            <li>Analyse des risques terrain et actions simples de maintenance préventive sur place</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="job" data-cat="qualite">
+        <summary><div><h3>Responsable Qualité Bureau d'études</h3><p class="org">Anti Retour System · Lanne (65)</p></div><span class="date">07/2011 – 05/2012</span></summary>
+        <div class="body">
+          <div class="tags"><span class="tag">Qualité &amp; audit</span><span class="tag a">Sécurité SI</span></div>
+          <ul>
+            <li>Mise en place du SMQ et obtention de la certification ISO 9001</li>
+            <li>Conformité des produits au cahier des charges et des dossiers de conception, mise à jour des plans sous TopSolid</li>
+            <li>Traitement des non-conformités et des incidents de sécurité informatique</li>
+            <li>Audits internes et fournisseurs</li>
+            <li>Animation de réunions et de formations qualité auprès des salariés</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="job" data-cat="maintenance">
+        <summary><div><h3>Ingénieur Méthodes Maintenance</h3><p class="org">Rio Tinto Alcan · Beyrède, Sarrancolin (65)</p></div><span class="date">06/2010 – 03/2011</span></summary>
+        <div class="body">
+          <div class="tags"><span class="tag a">Maintenance &amp; sécurité</span></div>
+          <ul>
+            <li>Mission : garantir la disponibilité des installations au moindre coût et en toute sécurité</li>
+            <li>Préparation et planification des opérations mécaniques et électriques de service</li>
+            <li>Gestion des contrats de sous-traitance et coordination des entreprises extérieures</li>
+            <li>Mise en place des contrats de contrôles réglementaires (rejets atmosphériques, équipements sous pression, moyens de levage)</li>
+            <li>Sécurité des interventions, y compris lors d'un arrêt ponctuel d'usine ; participation aux projets d'amélioration continue</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="job" data-cat="methodes qualite">
+        <summary><div><h3>Ingénieur Amélioration continue</h3><p class="org">VAM Drilling (groupe Vallourec) · Tarbes</p></div><span class="date">10/2008 – 01/2010</span></summary>
+        <div class="body">
+          <div class="tags"><span class="tag g">MSP / SPC</span><span class="tag g">Amélioration continue</span></div>
+          <ul>
+            <li>Mission : améliorer les processus industriels pour réduire les arrêts et augmenter la productivité de l'unité</li>
+            <li>Déploiement de la démarche MSP/SPC : cartes de contrôle, études de capabilité Cp/Cpk et Cm/Cmk, maîtrise de la variabilité</li>
+            <li><strong>Réduction de 30 % des temps d'arrêt</strong> sur le processus de débitage</li>
+            <li>Animation de groupes d'amélioration continue avec la maintenance, la forge, le bureau d'études, les méthodes et la production</li>
+            <li>Création de standards de production, améliorations techniques du process, benchmarking</li>
+            <li>Participation à l'obtention des certifications ISO 9001, ISO 14001 et OHSAS 18001, et au groupe de mise en place de l'ISO 27001</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="job" data-cat="methodes">
+        <summary><div><h3>Animateur Ligne logistique</h3><p class="org">Euralis Gastronomie · Tarbes</p></div><span class="date">08/2007 – 10/2008</span></summary>
+        <div class="body">
+          <ul>
+            <li>Management opérationnel d'une équipe structurée</li>
+            <li>Gestion des stocks ; anticipation et gestion des ruptures de la chaîne logistique</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="job" data-cat="methodes">
+        <summary><div><h3>Ingénieur R&amp;D</h3><p class="org">Alstom · Tarbes</p></div><span class="date">2005 – 2007</span></summary>
+        <div class="body">
+          <ul>
+            <li>Alstom Transport, laboratoire de recherche PEARL, avec l'ENIT : projet de recherche sur la technologie pressée (en remplacement du « bumping ») pour la connexion électrique en électronique de puissance embarquée haute température</li>
+            <li>Alstom Hydro : participation à la fabrication d'un alternateur (lecture de plans, planification des tâches, coordination des équipes)</li>
+          </ul>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<section id="realisations" aria-labelledby="re-title">
+  <div class="wrap">
+    <p class="kicker">Réalisations</p>
+    <h2 id="re-title">Trois histoires, racontées en situation, tâche, action, résultat</h2>
+    <p class="sub">La manière dont je travaille, sur trois exemples réels.</p>
+    <div class="grid reveal">
+      <article class="card">
+        <span class="badge done">Industrie</span>
+        <h3>Vallourec : la MSP contre les arrêts</h3>
+        <dl class="star">
+          <dt>Situation</dt><dd>Le processus de débitage connaissait trop d'arrêts, ce qui pénalisait la productivité de l'unité.</dd>
+          <dt>Tâche</dt><dd>Réduire ces arrêts en maîtrisant la variabilité du process.</dd>
+          <dt>Action</dt><dd>Mise en place de la MSP (cartes de contrôle, capabilités Cp/Cpk et Cm/Cmk), groupes d'amélioration avec la maintenance, la forge, le BE, les méthodes et la production, puis standardisation des bonnes pratiques.</dd>
+          <dt>Résultat</dt><dd><strong>−30 % de temps d'arrêt</strong> sur le débitage.</dd>
+        </dl>
+      </article>
+      <article class="card">
+        <span class="badge done">Qualité</span>
+        <h3>Anti Retour System : un SMQ jusqu'à la certification</h3>
+        <dl class="star">
+          <dt>Situation</dt><dd>Un bureau d'études qui devait se doter d'un système qualité pour être certifié.</dd>
+          <dt>Tâche</dt><dd>Concevoir et mettre en place le SMQ, garantir la conformité des produits au cahier des charges.</dd>
+          <dt>Action</dt><dd>Mise en place du système, traitement des non-conformités, audits fournisseurs, mise à jour des plans sous TopSolid, réunions et formations qualité pour les salariés.</dd>
+          <dt>Résultat</dt><dd><strong>Certification ISO 9001 obtenue.</strong></dd>
+        </dl>
+      </article>
+      <article class="card">
+        <span class="badge done">Projet personnel</span>
+        <h3>Ma maison : de la classe G à la classe A</h3>
+        <dl class="star">
+          <dt>Situation</dt><dd>Une maison classée G, véritable passoire thermique, avec électricité et plomberie à refaire.</dd>
+          <dt>Tâche</dt><dd>Mener seul une rénovation globale, en respectant les normes et les DTU de chaque poste.</dd>
+          <dt>Action</dt><dd>Chantier organisé et sécurisé, tâches menées en parallèle, calculs faits moi-même (IPN, UPN), électricité triphasée équilibrée, isolation poste par poste.</dd>
+          <dt>Résultat</dt><dd><strong>Maison étanche, classée A</strong>, factures d'énergie réduites ; permis d'extension obtenu.</dd>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="projets" aria-labelledby="pr-title">
+  <div class="wrap">
+    <p class="kicker">Projets en cours</p>
+    <h2 id="pr-title">Ce sur quoi je travaille en ce moment</h2>
+    <p class="sub">Trois chantiers qui montrent comment j'apprends : en construisant.</p>
+
+    <h3 style="margin:6px 0 12px">1 · Cybersécurité</h3>
+    <div class="grid reveal">
+      <article class="card">
+        <span class="badge done">Terminé · formation</span>
+        <h3>Projet Aero++ : cinq missions de sécurisation</h3>
+        <p class="meta">Projet de groupe de 300 h, Unlearn School (groupe AELION), 2023-2024</p>
+        <ul>
+          <li>Gestion des mots de passe pour 50 utilisateurs (Dashlane)</li>
+          <li>Laboratoire de sécurité sous VMware, VirtualBox et Kali Linux</li>
+          <li>Cryptographie avec OpenSSL : AES-256, RSA, SHA-256</li>
+          <li>Reconnaissance réseau avec Nmap et Legion</li>
+          <li>Test d'intrusion par ARP poisoning avec Ettercap</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="badge">En cours</span>
+        <h3>Mon laboratoire sous WSL Kali Linux</h3>
+        <p class="meta">Décembre 2026</p>
+        <ul>
+          <li>Claude Code installé dans WSL Kali Linux, sous VS Code</li>
+          <li>Passerelle d'API reliée depuis Windows : redirection de ports et règle de pare-feu dédiée</li>
+          <li>Versionnage avec Git et GitHub, commits et branches</li>
+          <li>Prompts et skills pour structurer mon travail</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="badge done">Documentation</span>
+        <h3>Une vingtaine de fiches techniques rédigées</h3>
+        <p class="meta">Pour documenter, comprendre et transmettre</p>
+        <ul>
+          <li>Cryptographie : AES, Triple DES, hachage, SHA-256, RSA, clé privée, OpenSSL</li>
+          <li>Attaques réseau : ARP poisoning, Ettercap</li>
+          <li>Outils et labos : Kali Linux, Nmap, Legion, Metasploit, DVWA, Dojo, VirtualBox</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 style="margin:30px 0 12px">2 · Ma maison</h3>
+    <div class="grid reveal">
+      <article class="card">
+        <span class="badge done">Rénovation terminée</span>
+        <h3>Rénovation globale, menée seul en 4 ans et demi</h3>
+        <ul>
+          <li><strong>Électricité :</strong> installation entièrement refaite en triphasé, phases équilibrées, mise aux normes</li>
+          <li><strong>Structure :</strong> ouverture d'un mur porteur au salon avec IPN dimensionné par mes calculs ; UPN calculés pour supporter un plancher</li>
+          <li><strong>Plomberie :</strong> réseaux et évacuations renouvelés, salle de bain démolie et refaite</li>
+          <li><strong>Second œuvre :</strong> isolation intérieure, placo, carrelage et peinture, chaque poste selon les DTU</li>
+          <li><strong>Extérieur :</strong> murs construits avec leurs fondations, préparation d'un chemin</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="badge">En cours</span>
+        <h3>Extension de la maison</h3>
+        <ul>
+          <li>Étude du PLU</li>
+          <li>Dossier de permis de construire monté et déposé moi-même</li>
+          <li>Permis obtenu : préparation du chantier</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Ce que ce projet démontre</h3>
+        <ul>
+          <li>Gérer un projet complet, de la conception à la réalisation</li>
+          <li>Organiser un chantier aux tâches parallèles</li>
+          <li>Appliquer la sécurité et l'analyse des risques au quotidien</li>
+          <li>Respecter les normes et les DTU, chercher l'information et rester autonome</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 style="margin:30px 0 12px">3 · Ma recherche d'emploi, traitée comme un projet</h3>
+    <div class="grid reveal">
+      <article class="card">
+        <span class="badge">En cours</span>
+        <h3>Un système pour candidater avec rigueur</h3>
+        <ul>
+          <li>Un CV maître structuré en données, décliné en CV d'une page adapté à chaque offre</li>
+          <li>Génération automatique des PDF à partir de ces données, avec Python</li>
+          <li>Une lettre de motivation spécifique à chaque poste</li>
+          <li>Analyse de chaque offre, tableau de suivi des candidatures, préparation d'entretien</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="badge">En cours</span>
+        <h3>Objectif</h3>
+        <ul>
+          <li>Un poste d'ingénieur qualité, méthodes ou amélioration continue en région toulousaine</li>
+          <li>Secteurs : industrie, aéronautique, services, avec la cybersécurité comme atout</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="competences" aria-labelledby="co-title">
+  <div class="wrap">
+    <p class="kicker">Compétences</p>
+    <h2 id="co-title">Hard skills et soft skills</h2>
+    <p class="sub">Classées par métier.</p>
+    <div class="skillcols reveal">
+      <article class="card"><h3>Qualité &amp; audit</h3><ul>
+        <li>SMQ ISO 9001</li><li>Approche processus</li><li>Maîtrise documentaire</li><li>Audits internes</li><li>Audits fournisseurs</li><li>Non-conformités</li><li>8D</li><li>5 Pourquoi</li><li>Ishikawa</li><li>CAPA</li><li>Causes racines</li><li>KPI</li><li>Plans d'actions</li><li>Reporting qualité</li><li>Procédures</li><li>Instructions de travail</li><li>Contrôle qualité</li><li>ISO 14001 / OHSAS 18001 (participation)</li></ul></article>
+      <article class="card"><h3>Méthodes &amp; amélioration continue</h3><ul>
+        <li>Lean</li><li>VSM</li><li>5S</li><li>Kaizen</li><li>SMED</li><li>DMAIC</li><li>PDCA</li><li>Six Sigma (sensibilisation)</li><li>MSP / SPC</li><li>Cp/Cpk, Cm/Cmk</li><li>AMDEC</li><li>TPM</li><li>TRS</li><li>Standardisation des postes</li><li>Gammes de fabrication</li><li>Modes opératoires</li><li>Lecture de plans</li></ul></article>
+      <article class="card"><h3>Maintenance, sécurité &amp; risques</h3><ul>
+        <li>Méthodes maintenance</li><li>Maintenance préventive</li><li>Sous-traitance</li><li>Contrôles réglementaires</li><li>Analyse des risques terrain</li><li>Sécurité des interventions</li><li>Risques industriels (CESI)</li></ul></article>
+      <article class="card"><h3>Cybersécurité &amp; data</h3><ul>
+        <li>Vulnérabilités</li><li>Tests d'intrusion</li><li>Audit des SI (ISO 19011)</li><li>RGPD</li><li>Cryptographie</li><li>Kali Linux</li><li>Nmap</li><li>Wireshark</li><li>Nessus / OpenVAS</li><li>Metasploit</li><li>Burp Suite</li><li>Splunk / Snort</li><li>SQL</li><li>Python (notions)</li><li>Git / GitHub</li></ul></article>
+      <article class="card"><h3>Gestion de projet &amp; outils</h3><ul>
+        <li>Agile / Scrum / Kanban</li><li>Gantt</li><li>MS Project</li><li>Jira</li><li>Trello</li><li>Asana</li><li>Monday</li><li>SAP</li><li>CATIA</li><li>TopSolid</li><li>Microsoft 365</li><li>Google Workspace</li><li>Claude Code (IA)</li></ul></article>
+      <article class="card"><h3>Soft skills</h3><ul>
+        <li>Rigueur</li><li>Réactivité</li><li>Autonomie</li><li>Esprit d'équipe</li><li>Leadership</li><li>Animation de réunions</li><li>Gestion des conflits</li><li>Sens de l'écoute</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="formations" aria-labelledby="fo-title">
+  <div class="wrap">
+    <p class="kicker">Formations</p>
+    <h2 id="fo-title">Formations, certifications et références</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="tablewrap reveal">
+      <table>
+        <thead><tr><th>Année</th><th>Formation ou certification</th><th>Établissement</th></tr></thead>
+        <tbody>
+          <tr><td>2023 – 2024</td><td>Développeur Full Stack Big Data / Cybersécurité, titre RNCP 32123 niveau 7 (bloc Cybersécurité)</td><td>Unlearn School (groupe AELION)</td></tr>
+          <tr><td>2024</td><td>Google Cybersecurity Professional Certificate</td><td>Google, via Coursera</td></tr>
+          <tr><td>2023</td><td>Google Project Management Certificate</td><td>Google, via Coursera</td></tr>
+          <tr><td>2007</td><td>Management de la Sécurité et des Risques Industriels</td><td>CESI Pau</td></tr>
+          <tr><td>2005</td><td>Master 2 Pro CFAO</td><td>École Nationale d'Ingénieurs de Tarbes (ENIT)</td></tr>
+          <tr><td>2003</td><td>Maîtrise Sciences et Techniques, Génie mécanique</td><td>FST de Béni Mellal</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid reveal" style="margin-top:18px">
+      <article class="card">
+        <h3>Formation réseau Cisco</h3>
+        <p class="meta">Formation suivie, sans passage de certification</p>
+        <ul>
+          <li>Fondamentaux, switching, adressage et routage IP, services IP</li>
+          <li>VLAN, trunk, spanning tree, EtherChannel, redondance de passerelle, WAN</li>
+          <li>Dépannage de niveau 2, RIP, EIGRP, OSPF, BGP, QoS</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Séminaires</h3>
+        <ul>
+          <li>Sensibilisation aux normes ISO (AFAQ), vers 2008</li>
+          <li>Présentation des méthodes Six Sigma</li>
+          <li>Centrales hydrauliques : démontage, maintenance, dispatching</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Mes références de travail</h3>
+        <p class="meta">Lues et appliquées en mission depuis 2008</p>
+        <ul>
+          <li>Norme ISO 9001 version 2008</li>
+          <li>Un manuel qualité ISO 9001 commenté</li>
+          <li><em>Le Reengineering</em>, de Michael Hammer et James Champy</li>
+          <li>Un ouvrage de référence sur le Lean</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="engagement" aria-labelledby="en-title">
+  <div class="wrap">
+    <p class="kicker">Engagement</p>
+    <h2 id="en-title">Le football, une école de gestion des conflits</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="grid reveal">
+      <article class="card">
+        <h3>Arbitre officiel</h3>
+        <p class="meta">District de Haute-Garonne, championnats seniors</p>
+        <p>Arbitre assistant en D1 et D2, arbitre central en D3, D4 et D5. L'arbitrage m'apprend à garder mon calme, à désamorcer les tensions plutôt que de sortir les cartons, et à rester ferme quand les limites sont dépassées.</p>
+      </article>
+      <article class="card">
+        <h3>Éducateur fédéral et dirigeant</h3>
+        <p class="meta">USSF Seysses/Frouzins</p>
+        <p>Bénévole, éducateur formé par la Fédération Française de Football (foot à 8 et foot à 11). J'ai suivi la même génération de joueurs de la catégorie U9 jusqu'aux U14 en 2025-2026, soit cinq saisons : planification des séances, transmission, esprit d'équipe, fidélité à un groupe.</p>
+      </article>
+      <article class="card">
+        <h3>Centres d'intérêt</h3>
+        <ul><li>Rénovation immobilière</li><li>Échecs</li><li>Lecture</li><li>Bricolage</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="contact" aria-labelledby="ct-title">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2 id="ct-title">Échangeons</h2>
+    <p class="sub">Un poste, une mission, une question ? Écrivez-moi via ce formulaire, je vous réponds rapidement. Vous pouvez aussi me joindre sur <a href="https://www.linkedin.com/in/ali-elhamdania" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    <form class="contact" id="contactForm" method="POST">
+      <div class="fg"><label for="name">Nom</label><input id="name" name="name" autocomplete="name" required></div>
+      <div class="fg"><label for="email">Votre email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="fg"><label for="company">Entreprise ou cabinet</label><input id="company" name="company" autocomplete="organization"></div>
+      <div class="fg"><label for="subject">Objet</label>
+        <select id="subject" name="subject"><option>Un poste en CDI ou CDD</option><option>Une mission</option><option>Une question sur mon parcours</option><option>Autre</option></select></div>
+      <div class="fg"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+      <div class="hp" aria-hidden="true"><label>Ne pas remplir<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn primary" type="submit">Envoyer le message</button>
+      <p id="formmsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 2026 Ali El Hamdania · Région toulousaine</div></footer>
+
+<script>
+/* ===== À REMPLIR APRÈS CRÉATION DES COMPTES GRATUITS ===== */
+const FORMSPREE_ID = "";      /* identifiant du formulaire sur formspree.io, ex. "xyzabcde" */
+const GOATCOUNTER_CODE = "";  /* code du site sur goatcounter.com, ex. "ali-portfolio" */
+/* ========================================================= */
+
+try{ if(GOATCOUNTER_CODE){
+  const s=document.createElement('script'); s.async=true;
+  s.dataset.goatcounter='https://'+GOATCOUNTER_CODE+'.goatcounter.com/count';
+  s.src='https://gc.zgo.at/count.js'; document.head.appendChild(s);
+}}catch(e){}
+
+/* thème */
+const root=document.documentElement, tb=document.getElementById('themeBtn');
+try{const t=localStorage.getItem('theme'); if(t) root.dataset.theme=t;}catch(e){}
+tb.addEventListener('click',()=>{
+  const dark=(root.dataset.theme==='dark')||(!root.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);
+  root.dataset.theme=dark?'light':'dark';
+  try{localStorage.setItem('theme',root.dataset.theme);}catch(e){}
+});
+
+/* filtres des missions */
+document.querySelectorAll('.fbtn').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.fbtn').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll('#jobs .job').forEach(j=>{j.hidden=!(f==='all'||j.dataset.cat.split(' ').includes(f));});
+}));
+
+/* apparition au défilement */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* formulaire */
+const form=document.getElementById('contactForm'), msg=document.getElementById('formmsg');
+form.addEventListener('submit',async ev=>{
+  ev.preventDefault();
+  if(!FORMSPREE_ID){msg.textContent="Le formulaire n'est pas encore activé. Écrivez-moi sur LinkedIn en attendant.";return;}
+  msg.textContent='Envoi en cours…';
+  try{
+    const r=await fetch('https://formspree.io/f/'+FORMSPREE_ID,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+    if(r.ok){msg.textContent='Message envoyé, merci ! Je vous réponds rapidement.';form.reset();}
+    else{msg.textContent="L'envoi a échoué. Écrivez-moi sur LinkedIn.";}
+  }catch(e){msg.textContent="Erreur réseau. Écrivez-moi sur LinkedIn.";}
+});
+</script>
+</body>
+</html>
